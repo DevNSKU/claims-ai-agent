@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Data: only synthetic data is committed (data/synthetic/)
+data/*
+!data/synthetic/
+*.dump
+*.sql.gz
+
+# Local / tooling
+*.log
+.tmp-*
+.DS_Store
+.idea/
+.vscode/
